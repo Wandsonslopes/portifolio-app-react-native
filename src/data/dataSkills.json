@@ -1,0 +1,25 @@
+{
+  "frontend": [
+    { "label": "HTML", "level": 5 },
+    { "label": "CSS", "level": 5 },
+    { "label": "JavaScript", "level": 5 },
+    { "label": "TypeScript", "level": 5 },
+    { "label": "React.js", "level": 5 },
+    { "label": "Next.js", "level": 5 },
+    { "label": "Tailwind CSS", "level": 5 },
+    { "label": "Styled Components", "level": 5 }
+  ],
+  "mobile": [
+    { "label": "React Native", "level": 5 },
+    { "label": "Expo", "level": 5 }
+  ],
+  "backend": [
+    { "label": "Node.js", "level": 3 },
+    { "label": "Express.js", "level": 3 },
+    { "label": "MySQL", "level": 3 }
+  ],
+  "devops": [
+    { "label": "Git/GitHub", "level": 5 },
+    { "label": "CI/CD", "level": 4 }
+  ]
+}
